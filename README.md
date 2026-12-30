@@ -199,10 +199,10 @@ Below we note each pre-existing algorithm included, with the links to the origin
 ## Citation
 
 ```bibtex
-@article{jain2026hmagat,
+@inproceedings{jain2026hmagat,
   title={Pairwise is Not Enough: Hypergraph Neural Networks for Multi-Agent Pathfinding},
   author={Jain, Rishabh and Okumura, Keisuke and Amir, Michael and Liò, Pietro and Prorok, Amanda},
+  booktitle={The Fourteenth International Conference on Learning Representations},
   year={2026},
-  journal={arXiv preprint arxiv:2602.06733}
 }
 ```
